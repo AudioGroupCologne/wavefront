@@ -21,7 +21,7 @@ jobs:
       matrix:
         platform:
           - release_for: Linux-Gnu-x86_64
-            os: ubuntu-20.04
+            os: ubuntu-22.04
             target: x86_64-unknown-linux-gnu
             bin: wavefront
             name: wavefront-linux-gnu-x86_64.tar.gz
