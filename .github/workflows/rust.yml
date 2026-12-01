@@ -60,7 +60,7 @@ jobs:
           target: ${{ matrix.platform.target }}
           args: "--locked --release"
           strip: true
-          toolchain: stable
+          toolchain: 1.85.0
       - name: Package as archive
         shell: bash
         run: |
